@@ -10,6 +10,9 @@ Mechatronics student exploring where AI meets mechatronics, and learning AI engi
 
 ## Projects
 
+**[bimanual-imitation-learning-pipeline](https://github.com/IanSonyCherian/bimanual-imitation-learning-pipeline)**: a simulated two-arm ALOHA robot learns to pass a cube from 50 human demos. Data checks, ACT trained on AWS SageMaker (82% success), inference service and a 50 Hz control loop with a safety fallback.  
+`Python` · `PyTorch` · `MuJoCo` · `LeRobot` · `AWS SageMaker` · `FastAPI`
+
 **[NoFussApps](https://nofussapps.de)**: my own app label, live at nofussapps.de.
 
 **[APP_Timer](https://github.com/IanSonyCherian/APP_Timer)**: interval timer app for workouts, study, chess and reaction drills.  
