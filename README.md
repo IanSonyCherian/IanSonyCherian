@@ -4,9 +4,9 @@ Mechatronics student exploring where AI meets mechatronics, and learning AI engi
 
 ## Currently exploring
 
-- Building LLM-powered apps
-- AI agents
 - Computer vision for robotics
+- AI agents
+- Building LLM-powered apps
 
 ## Projects
 
